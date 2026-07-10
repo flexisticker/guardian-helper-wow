@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.10.2] - 2026-07-10
+
+### Fix
+- **TOC-Interface auf 20506** für WoW-Patch 2.5.6 angehoben — Addon wurde als „veraltet" angezeigt (Classic Era bleibt 11508)
+
+### Geändert
+- Version 4.10.2 / TOC 2.6.2
+
 ## [4.10.1] - 2026-06-21
 
 ### Fix

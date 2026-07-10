@@ -2,7 +2,7 @@
 -- GuardianHelper v4.9.1 — Aggro Monitor + Config
 -- Guardian Druid Tank — TBC Classic 2.5.5
 -- ============================================================
-local VERSION = "4.10.1"
+local VERSION = "4.10.2"
 
 local DB
 local LOCALE = GetLocale()
