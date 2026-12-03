@@ -1,0 +1,18 @@
+name: Sicherheit
+
+# Checkliste Punkt 21: keine Geheimnisse im Repo und keine im Browser-Code (.github/geheim-check.sh)
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  geheimnisse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Geheimnis-Prüfung – nichts Geheimes im Browser-Code (Checkliste Punkt 21)
+        run: bash .github/geheim-check.sh
